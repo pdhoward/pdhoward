@@ -19,7 +19,7 @@
 
 ### What we build
 
-Most businesses don't need a frontier model to book an appointment or code a medical record. They need a machine that does **one job well**, follows **their rules**, and keeps **their data** at home.
+Most businesses don't need a frontier model to book an appointment or code a medical record. They need a machine that does **one job well**, follows **their rules**, and keeps **their data** at home. Which we make happen with fully-tested open source small language models (run in the cloud or on a machine at your site).
 
 That is what Strategic Machines delivers:
 
