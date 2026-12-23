@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://strategicmachines.ai">Website</a> ·
   <a href="https://blog.strategicmachines.ai">Blog</a> ·
+  <a href="https://pdhoward.github.io">About me</a> ·
   <a href="https://www.linkedin.com/in/patrickhowardusa/">LinkedIn</a>
 </p>
 
@@ -40,6 +41,17 @@ Behind the machines is **the Accelerator**: our crew of AI agents that reads a b
 | [**Stays Machine**](https://strategicmachines.ai/machines) | Turns guest inquiries into direct bookings, under the property's own stay rules. |
 
 More are in design: order processing, revenue recovery, payment fraud screening, contract obligations and more. [See every machine →](https://strategicmachines.ai/machines)
+
+### Open source
+
+Small, zero-dependency tools from the way we build and test machines. MIT licensed.
+
+| Repo | What it does |
+| --- | --- |
+| [**voice-agent-bench**](https://github.com/pdhoward/voice-agent-bench) | Tests a voice or chat agent at scale with seeded caller personas, over text or a real speech loop, and reports task success, latency and word error rate. |
+| [**one-job-machine**](https://github.com/pdhoward/one-job-machine) | A minimal machine that owns one job: the business rules live as data, every tool call is audited, and it ships with an OpenAPI spec. |
+| [**slm-clock-bench**](https://github.com/pdhoward/slm-clock-bench) | Benchmarks small language models by clock time and cost per conversation on any OpenAI-compatible endpoint. |
+| [**pii-guard-lite**](https://github.com/pdhoward/pii-guard-lite) | Redacts and restores personal data before text reaches a model, with a benchmark for leaks and over-redaction. |
 
 ### From the blog
 
